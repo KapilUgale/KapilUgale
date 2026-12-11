@@ -67,7 +67,9 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 
 </div>
 
-💻 Programming Languages
+<p align="center">
+  💻 Programming Languages
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,php&theme=light"/>
@@ -82,7 +84,9 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 <img src="https://img.shields.io/badge/PHP-DBEAFE?style=for-the-badge&logo=php&logoColor=7C3AED"/>
 </p>
 
-🌐 Frontend Development
+<p align ="center">
+  🌐 Frontend Development
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light"/>
@@ -94,7 +98,9 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 <img src="https://img.shields.io/badge/React-FCE7F3?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
-⚙️ Backend Development
+<p align ="center">
+ ⚙️ Backend Development
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=light"/>
@@ -106,7 +112,9 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 <img src="https://img.shields.io/badge/Flask-D1FAE5?style=for-the-badge&logo=flask&logoColor=374151"/>
 </p>
 
-🤖 Artificial Intelligence & Machine Learning
+<p align ="center">
+ 🤖 Artificial Intelligence & Machine Learning
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Machine%20Learning-FFEDD5?style=for-the-badge&logo=scikitlearn&logoColor=EA580C"/>
@@ -117,7 +125,10 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 <img src="https://img.shields.io/badge/Sentence%20Transformers-FFEDD5?style=for-the-badge"/>
 </p>
 
+
+<p align ="center">
 ⛓️ Blockchain & Web3
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=solidity&theme=light"/>
@@ -129,7 +140,9 @@ My interests include Full-Stack Development, Python, Artificial Intelligence, Ma
 <img src="https://img.shields.io/badge/Solidity-F3E8FF?style=for-the-badge&logo=solidity&logoColor=363636"/>
 </p>
 
+<p align ="center">
 🗄️ Databases & Development Tools
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,linux&theme=light"/>
