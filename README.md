@@ -4,11 +4,77 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=320&text=KAPIL%20VILAS%20UGALE&fontSize=58&fontColor=404040&stroke=F0ABFC&strokeWidth=2&animation=twinkling&color=0:06B6D4,15:6366F1,30:A855F7,45:EC4899,60:F97316,75:8B5CF6,90:0EA5E9,100:34D399"/>
 
+
+
+
 <!-- ANIMATED TYPING -->
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=21&duration=1800&pause=500&color=9333EA&center=true&vCenter=true&width=850&height=55&lines=SOFTWARE+DEVELOPER;FULL+STACK+DEVELOPER;PYTHON+%7C+AI%2FML+ENTHUSIAST;BUILDING+INTELLIGENT+APPLICATIONS;TURNING+IDEAS+INTO+REALITY" />
 
 <br/>
+
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-DCFCE7?style=for-the-badge&labelColor=16A34A"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FULL--TIME%20ROLES-SOFTWARE%20DEVELOPER-DBEAFE?style=for-the-badge&labelColor=2563EB"/>
+
+<img src="https://img.shields.io/badge/INTERNSHIPS-FULL%20STACK%20%7C%20AI%2FML-F3E8FF?style=for-the-badge&labelColor=9333EA"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/📍LOCATION-MAHARASHTRA%2C%20INDIA-FCE7F3?style=for-the-badge&labelColor=DB2777"/>
+
+<br/><br/>
+
+🚀 Open to Full-Time Roles | Internships | Exciting Collaborations
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+
+
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20%2B%20AI%2FML-EDE9FE?style=for-the-badge&labelColor=7C3AED"/>
+
+<img src="https://img.shields.io/badge/INTERESTED%20IN-SOFTWARE%20ENGINEERING-D1FAE5?style=for-the-badge&labelColor=059669"/>
+
+<img src="https://img.shields.io/badge/CURRENTLY%20EXPLORING-RAG%20%7C%20NLP%20%7C%20AI-FCE7F3?style=for-the-badge&labelColor=DB2777"/>
+
+<br/>
+
+
+</div>
+
+
+<br/><br/>
+
 
 <img src="https://img.shields.io/badge/CREATIVE%20MIND-EC4899?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/TECH%20ENTHUSIAST-8B5CF6?style=for-the-badge"/>
