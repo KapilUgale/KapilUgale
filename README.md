@@ -356,7 +356,7 @@ MERN E-Commerce Bootcamp	DevTown
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=KapilUgale&theme=default&hide_border=true&background=F5F3FF&ring=8B5CF6&fire=F97316&currStreakLabel=7C3AED&sideLabels=0284C7&currStreakNum=DB2777&sideNums=059669&dates=64748B" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=KapilUgale&theme=default&hide_border=true&background=F5F3FF&ring=8B5CF6&fire=F97316&currStreakLabel=7C3AED&sideLabels=0284C7&currStreakNum=DB2777&sideNums=059669&dates=64748B" />
 
 <br/><br/>
 
