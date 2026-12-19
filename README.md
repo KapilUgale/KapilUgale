@@ -351,6 +351,24 @@ MERN E-Commerce Bootcamp	DevTown
 📊 A snapshot of my development activity
 
 
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KapilUgale&show_icons=true&hide_border=true&theme=default&title_color=7C3AED&icon_color=0284C7&text_color=475569&bg_color=F0F9FF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KapilUgale&layout=compact&hide_border=true&theme=default&title_color=DB2777&text_color=475569&bg_color=FDF2F8" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=KapilUgale&theme=default&hide_border=true&background=F5F3FF&ring=8B5CF6&fire=F97316&currStreakLabel=7C3AED&sideLabels=0284C7&currStreakNum=DB2777&sideNums=059669&dates=64748B" />
+
+<br/><br/>
+
+🌈 Contribution Journey
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KapilUgale&bg_color=F0F9FF&color=7C3AED&line=0891B2&point=EC4899&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity"/>
+
+</div>
+
 
 <!-- CURRENTLY LEARNING -->
 
