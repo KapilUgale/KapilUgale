@@ -343,6 +343,11 @@ MERN E-Commerce Bootcamp	DevTown
 <!-- GITHUB ANALYTICS -->
 
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:BAE6FD,100:C4B5FD&height=65&section=header&text=GITHUB%20ANALYTICS&fontSize=25&fontColor=4338CA&animation=fadeIn"/>
+
+
 📊 A snapshot of my development activity
 
 <br/>
